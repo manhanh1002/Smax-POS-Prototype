@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand Colors from design-analysis.json */
+    /* Background: #f8f9fa */
+    --background: 210 20% 98%;
+    /* Foreground/Text: #0f1835 */
+    --foreground: 226 56% 13%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 226 56% 13%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 226 56% 13%;
+
+    /* Primary: #0f1835 */
+    --primary: 226 56% 13%;
+    --primary-foreground: 0 0% 100%;
+
+    /* Secondary: #f4f6fa */
+    --secondary: 220 33% 97%;
+    --secondary-foreground: 226 56% 13%;
+
+    /* Muted: #f4f6fa */
+    --muted: 220 33% 97%;
+    /* Muted Foreground: #5d6272 */
+    --muted-foreground: 226 10% 41%;
+
+    /* Accent: #fa6e5b */
+    --accent: 7 93% 67%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+
+    /* Border: #e8ecf2 */
+    --border: 216 33% 93%;
+    --input: 216 33% 93%;
+    --ring: 226 56% 13%;
+
+    --radius: 0.5rem;
+  }
+
+  .dark {
+    /* TODO: Define dark mode colors based on brand if needed.
+       For now, keeping existing or adjusting slightly to blueish darks */
+    --background: 226 56% 5%; /* Very dark version of primary */
+    --foreground: 210 40% 98%;
+
+    --card: 226 56% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 226 56% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 226 56% 40%; /* Lighter version for dark mode */
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 226 30% 20%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 226 30% 20%;
+    --muted-foreground: 215 20.2% 65.1%;
+
+    --accent: 7 93% 67%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 226 30% 20%;
+    --input: 226 30% 20%;
+    --ring: 226 56% 40%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
